@@ -1,4 +1,4 @@
-[![DOI](https://sandbox.zenodo.org/badge/github/1437210685.svg)](https://handle.test.datacite.org/10.5072/zenodo.648950)
+[![DOI](https://zenodo.org/badge/github/1437210685.svg)](https://doi.org/10.5281/zenodo.25014949)
 
 # LTEE variant calling
 
