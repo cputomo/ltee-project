@@ -43,7 +43,7 @@ A container image of the pipeline environment can be built from
 
 ## Hardware
 
-Any laptop from the last few years. Measured on 2026-10-24 (Apple M3 Pro,
+Any laptop from the last few years. Measured on 2026-12-08 (Apple M3 Pro,
 12 cores): about 3.7 GB of disk for the software environments, 332 MB for the
 raw data and 100 MB for the results; the workflow takes under a minute and
 less than 1 GB of memory.
